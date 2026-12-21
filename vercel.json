@@ -2,122 +2,122 @@
  "trailingSlash": true,
  "redirects": [
   {
-   "source": "/crown-thinning-etc",
+   "source": "/crown-thinning-etc{/}?",
    "destination": "/crown-reduction/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-services-crown-thinning-reduction",
+   "source": "/dublin-tree-services-crown-thinning-reduction{/}?",
    "destination": "/crown-reduction/",
    "permanent": true
   },
   {
-   "source": "/tree-pruning-and-trimming-in-the-dublin-area-abatis-dublin-tree-services",
+   "source": "/tree-pruning-and-trimming-in-the-dublin-area-abatis-dublin-tree-services{/}?",
    "destination": "/tree-pruning/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-services-pruning",
+   "source": "/dublin-tree-services-pruning{/}?",
    "destination": "/tree-pruning/",
    "permanent": true
   },
   {
-   "source": "/tree-felling-services-at-abatis-dublin-tree-services",
+   "source": "/tree-felling-services-at-abatis-dublin-tree-services{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/services-of-abatis-dublin-tree-services",
+   "source": "/services-of-abatis-dublin-tree-services{/}?",
    "destination": "/services/",
    "permanent": true
   },
   {
-   "source": "/about-abatis-dublin-tree-services",
+   "source": "/about-abatis-dublin-tree-services{/}?",
    "destination": "/about-us/",
    "permanent": true
   },
   {
-   "source": "/hedge-trimming-dublin-tree-company",
+   "source": "/hedge-trimming-dublin-tree-company{/}?",
    "destination": "/hedge-cutting/",
    "permanent": true
   },
   {
-   "source": "/tree-removaldublin-tree-servicesabatis",
+   "source": "/tree-removaldublin-tree-servicesabatis{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/tree-removal-process-tree-services-company-dublin-abatis",
+   "source": "/tree-removal-process-tree-services-company-dublin-abatis{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/tree-removal-completed-tree-services-company-dublin-abatis",
+   "source": "/tree-removal-completed-tree-services-company-dublin-abatis{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/tree-dismantling-tree-services-company-dublin-abatis",
+   "source": "/tree-dismantling-tree-services-company-dublin-abatis{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/tree-dismantling-services-dublin-tree-service-glasnevin",
+   "source": "/tree-dismantling-services-dublin-tree-service-glasnevin{/}?",
    "destination": "/tree-felling/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-services-company-abatis-dublin-tree-services",
+   "source": "/dublin-tree-services-company-abatis-dublin-tree-services{/}?",
    "destination": "/gallery/",
    "permanent": true
   },
   {
-   "source": "/videos",
+   "source": "/videos{/}?",
    "destination": "/gallery/",
    "permanent": true
   },
   {
-   "source": "/blog",
+   "source": "/blog{/}?",
    "destination": "/gallery/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-company-dublin-tree-services",
+   "source": "/dublin-tree-company-dublin-tree-services{/}?",
    "destination": "/services/",
    "permanent": true
   },
   {
-   "source": "/abatis-dublin-tree-services",
+   "source": "/abatis-dublin-tree-services{/}?",
    "destination": "/services/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-services-job-finished",
+   "source": "/dublin-tree-services-job-finished{/}?",
    "destination": "/gallery/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-servicestree-caretree-surgery",
+   "source": "/dublin-tree-servicestree-caretree-surgery{/}?",
    "destination": "/services/",
    "permanent": true
   },
   {
-   "source": "/dublin-tree-services-companyabatis-dublin-tree-services",
+   "source": "/dublin-tree-services-companyabatis-dublin-tree-services{/}?",
    "destination": "/services/",
    "permanent": true
   },
   {
-   "source": "/test",
+   "source": "/test{/}?",
    "destination": "/",
    "permanent": true
   },
   {
-   "source": "/test-2",
+   "source": "/test-2{/}?",
    "destination": "/",
    "permanent": true
   },
   {
-   "source": "/884-2",
+   "source": "/884-2{/}?",
    "destination": "/",
    "permanent": true
   }
