@@ -178,3 +178,22 @@ footer{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px 48px;padding-bl
 .hero{align-items:start}
 .hero>.ring,.hero>form,.hero>section{margin-top:clamp(24px,3vw,40px)}
 @media(max-width:860px){.hero>header{margin-top:20px}}
+/* ---- Phone pass ---- */
+@media(max-width:600px){
+body{font-size:16.5px}
+.band{padding-block:44px}
+h2{font-size:clamp(25px,7vw,30px);line-height:1.15}
+.hero{padding-bottom:28px}
+.hero>img{height:min(80vw,330px);object-position:68% 42%}
+.hero>header{margin-top:16px;padding:24px 20px}
+.hero .proof{flex-direction:column;gap:4px;font-size:14px;margin-bottom:12px}
+.hero h1{font-size:clamp(31px,8.6vw,38px);line-height:1.08}
+.hero header p:not(.btns){font-size:17px}
+.hero .btns{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.hero .btns .btn{width:100%;justify-content:center;min-height:52px;box-sizing:border-box}
+.steps li{padding:16px 16px 16px 0}
+.steps li::before{font-size:32px}
+.faq summary,details>summary{min-height:48px;display:flex;align-items:center}
+input[type=text],input[type=tel],input[type=email],textarea,select{font-size:16px}
+}
+@media(max-width:600px){.deep .btns,.cta .btns{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.deep .btns .btn,.cta .btns .btn{width:100%;justify-content:center;box-sizing:border-box;min-height:52px}}
