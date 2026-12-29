@@ -171,3 +171,6 @@ footer{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px 48px;padding-bl
 @keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.6deg)}}@keyframes swaytree{from{rotate:-.7deg}to{rotate:.8deg}}
 @keyframes rise{from{opacity:.2;transform:translateY(56px)}}@keyframes slide{from{transform:translateX(-50px)}to{transform:translateX(30px)}}@keyframes slide2{from{transform:translateX(40px)}to{transform:translateX(-20px)}}@keyframes drift{to{transform:translateY(70px)}}@keyframes stuck{to{box-shadow:0 10px 30px -12px #0c24125c}}
 .flagged{margin-top:16px;padding:16px 18px;border-radius:10px;background:var(--orange);color:var(--on-orange)}.flagged a{color:inherit;font-weight:700}
+.hero .proof{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 16px;font-size:14.5px;font-weight:600;color:#cfe3cf}
+.hero .proof span{display:inline-flex;align-items:center;gap:7px}
+.hero .proof .i{width:18px;height:18px;color:#ff9a4d}
