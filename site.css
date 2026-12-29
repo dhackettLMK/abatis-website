@@ -174,3 +174,7 @@ footer{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px 48px;padding-bl
 .hero .proof{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 16px;font-size:14.5px;font-weight:600;color:#cfe3cf}
 .hero .proof span{display:inline-flex;align-items:center;gap:7px}
 .hero .proof .i{width:18px;height:18px;color:#ff9a4d}
+.hero>header{margin-top:clamp(24px,3vw,40px)}
+.hero{align-items:start}
+.hero>.ring,.hero>form,.hero>section{margin-top:clamp(24px,3vw,40px)}
+@media(max-width:860px){.hero>header{margin-top:20px}}
